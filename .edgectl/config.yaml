@@ -1,0 +1,7 @@
+# process 
+EDGECTL_CO_URL=http://localhost:8080
+EDGECTL_LO_URL=http://localhost:8081
+EDGECTL_EN_URL=http://localhost:8082
+# EDGECTL_CO_URL=http://localhost:9001
+# EDGECTL_LO_URL=http://localhost:9010
+# EDGECTL_EN_URL=http://localhost:9100
